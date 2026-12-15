@@ -1,0 +1,971 @@
+{
+  "generated_at": "2026-12-15T19:14:23Z",
+  "source": "Notion ARCHIVE",
+  "works": [
+    {
+      "id": "in-a-rut",
+      "title": "IN A RUT",
+      "genre": "오메가버스 · 현대물 · 남친 · 의무적관계",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "서정원-432967ea",
+          "name": "서정원",
+          "role": "오메가버스 · 현대물",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e1802dae14e905aed147b8.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "\"이번 주말에 러트야.\" 영원할거라 맹세했지만 이젠 숙제가 된 사이",
+          "traits": [
+            "장르: 오메가버스, 현대물, 남친, 의무적관계"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e1802dae14e905aed147b8",
+          "platforms": [
+            "Zello"
+          ],
+          "links": [
+            "https://zellochat.kr/c/c-273e27a5-b0cb-4b86-a8e8-a19cc8da80d6?s=N4PZ5K"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "덫",
+      "title": "덫",
+      "genre": "느와르 · 다인물 · 짝사랑 · 재회 · 피폐 · 소꿉친구 · 혐관 · 계약",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "덫-범진과-의환-432967ea",
+          "name": "덫 : 범진과 의환",
+          "role": "느와르 · 다인물",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180919b81ff3f53843050.jpg",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "나 대신 감빵에 간 남자와 이 모든 것을 설계한 남자.",
+          "traits": [
+            "장르: 느와르, 다인물, 짝사랑, 재회, 피폐, 소꿉친구, 혐관, 계약"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e180919b81ff3f53843050",
+          "platforms": [
+            "bloom",
+            "Tingle"
+          ],
+          "links": [
+            "https://bloom-ai.me/content/c14e9bb4-a28f-402c-a3cf-a63120528d1d",
+            "https://tingle.chat/chat/characters/61667"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "마왕성-상담소",
+      "title": "마왕성 상담소",
+      "genre": "판타지 · 타이쿤 · 다인물 · 수인 · 인외",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "블룸-블루밍-선정작-432967ea",
+          "name": "⭐블룸 블루밍 선정작",
+          "role": "판타지 · 타이쿤",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e1802eb224caf4d4c2ce90.gif",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "마왕성 상담소 정상영업합니다!",
+          "traits": [
+            "장르: 판타지, 타이쿤, 다인물, 수인, 인외"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e1802eb224caf4d4c2ce90",
+          "platforms": [
+            "bloom",
+            "Tingle"
+          ],
+          "links": [
+            "https://bloom-ai.me/content/a6b956f0-f04a-47fa-901e-9d203359a607",
+            "https://tingle.chat/chat/characters/61304"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sanguis",
+      "title": "Sanguis",
+      "genre": "판타지 · 현대물 · 인외",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "히르-윤-432967ea",
+          "name": "히르 윤",
+          "role": "판타지 · 현대물",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e1806c8c1cc9e6c36e3467.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "애교 많고 순둥한 내 최애가 흡혈귀란다;; 미치겠다 별들아.",
+          "traits": [
+            "장르: 판타지, 현대물, 인외"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e1806c8c1cc9e6c36e3467",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/65d676c5-77f9-4c3c-82d8-d593b83699e6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "호귀전",
+      "title": "호귀전",
+      "genre": "판타지 · 동양풍 · 인외 · 수인 · 계약",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "블룸-블루밍-선정작-432967ea",
+          "name": "⭐블룸 블루밍 선정작",
+          "role": "판타지 · 동양풍",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e1801d8676c5b4350db8cb.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "후궁이 된 이후로 밤마다 호랑이에게 잡아 먹히는 꿈을 꾼다.｜범휘",
+          "traits": [
+            "장르: 판타지, 동양풍, 인외, 수인, 계약"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e1801d8676c5b4350db8cb",
+          "platforms": [
+            "bloom",
+            "Tingle",
+            "WHIF",
+            "Zello"
+          ],
+          "links": [
+            "https://bloom-ai.me/content/e21d8aa7-3bd1-4263-b272-9c3f736f394d",
+            "https://www.whif.io/characters/90432641-16e8-4ec7-acbc-75846a790e79",
+            "https://tingle.chat/chat/characters/61927",
+            "https://zellochat.kr/c/c-b6c88434-f316-4aef-a7ea-f73540c04d55?s=N4PZ5K"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fog-ice",
+      "title": "Fog & Ice",
+      "genre": "판타지 · 시대물 · 느와르 · 아저씨",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "빅토르-장-432967ea",
+          "name": "빅토르 장",
+          "role": "판타지 · 시대물",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180aaafbbe7bffe8fdc7c.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "새로운 세계에 눈을 뜬 대부님의 이중생활",
+          "traits": [
+            "장르: 판타지, 시대물, 느와르, 아저씨"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e180aaafbbe7bffe8fdc7c",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/3f81f80e-1bac-4cc6-9502-883666e457ba"
+          ]
+        },
+        {
+          "id": "알렉세이-카잔-432967ea",
+          "name": "알렉세이 카잔",
+          "role": "판타지 · 시대물",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e1808284c4d3eb1652e318.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "주인님의 온실은 여전히 안온한가 봅니다.",
+          "traits": [
+            "장르: 판타지, 시대물, 재회, 아저씨, 느와르"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e1808284c4d3eb1652e318",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/6f463313-32a3-4f24-aa7c-822087b6021c"
+          ]
+        },
+        {
+          "id": "이젠느-클로드-432967ea",
+          "name": "이젠느 클로드",
+          "role": "판타지 · 시대물",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180abb5d1f1a59227543b.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "분명 제 남친이었는데요, 모두가 여자로 알고 있습니다.",
+          "traits": [
+            "장르: 판타지, 시대물, 재회, 느와르, 혐관, 까칠, 문란, 피폐"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e180abb5d1f1a59227543b",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/2e4bae3e-2497-4df9-989e-1c56baa29f37"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terra-nova",
+      "title": "TERRA-NOVA",
+      "genre": "판타지 · 아포칼립스 · 다인물 · 액션",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "팅글-8월-공모전-당선작-432967ea",
+          "name": "⭐ 팅글 8월 공모전 당선작",
+          "role": "판타지 · 아포칼립스",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180efa161d61f810c39a8.jpg",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "황무지가 된 지구, 버려진 사람들, 그리고 괴물.｜TERRA-NOVA",
+          "traits": [
+            "장르: 판타지, 아포칼립스, 다인물, 액션"
+          ],
+          "url": "https://app.notion.com/p/TERRA-NOVA-8-432967ea44e180efa161d61f810c39a8",
+          "platforms": [
+            "Tingle"
+          ],
+          "links": [
+            "https://tingle.chat/chat/characters/52028"
+          ]
+        },
+        {
+          "id": "아브람-432967ea",
+          "name": "아브람",
+          "role": "판타지 · 아포칼립스",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180d49f50da46a75022d7.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "아이를 낳아주십시오. 그럼 당신이 원하는 것은 무엇이든 가질 수 있게 해드리지요. 물론, 그 아이를 제외하고 말입니다.",
+          "traits": [
+            "장르: 판타지, 아포칼립스, 아저씨, 계약"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e180d49f50da46a75022d7",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/8d359fb3-c82c-4433-b9a8-8c6a6916f1ff"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "꾸짖을-갈",
+      "title": "꾸짖을 갈!",
+      "genre": "느와르 · 재회",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "갈무은-432967ea",
+          "name": "갈무은",
+          "role": "느와르 · 재회",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180cfb157d9b21063b9bb.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "워, 눈깔 그렇게 뜨지 마. 무서워서 살겠나.",
+          "traits": [
+            "장르: 느와르, 재회"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e180cfb157d9b21063b9bb",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/1ef2a12c-cdd4-40f5-8619-5551fcb1ebe2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "날-것",
+      "title": "날 것",
+      "genre": "아포칼립스",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "정기율-432967ea",
+          "name": "정기율",
+          "role": "아포칼립스",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180868384f733c188fb4e.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "좀비 사태 이후 집에서 나가자마자 마주친 게 양아치다.",
+          "traits": [
+            "장르: 아포칼립스"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e180868384f733c188fb4e",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/ff06221a-c2b0-4daa-87c8-bce6f7603450"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "네가-죽은-그-해-여름",
+      "title": "네가 죽은 그 해 여름",
+      "genre": "학원물 · 청춘물 · 미스테리 · 남친 · 재회",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "네가-죽은-그-해-여름-432967ea",
+          "name": "네가 죽은 그 해 여름",
+          "role": "학원물 · 청춘물",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e1806484e7c6c0ded03e39.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "너는 푸름이 찬란한 빛을 머금던 그 해 여름, 죽었다.",
+          "traits": [
+            "장르: 학원물, 청춘물, 미스테리, 남친, 재회"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e1806484e7c6c0ded03e39",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/e980a041-be7c-434e-b267-a0e13d04f8f9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "백귀야행",
+      "title": "백귀야행",
+      "genre": "판타지 · 인외 · 오컬트",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "타이신-432967ea",
+          "name": "타이신",
+          "role": "판타지 · 인외",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e18042b02affacd841f97d.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "미, 미안. 한 입만 할게…",
+          "traits": [
+            "장르: 판타지, 인외, 오컬트"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e18042b02affacd841f97d",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/5a111afa-2c8d-45c6-a119-b64b3d05aafe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "앙큼남친-zip",
+      "title": "앙큼남친.zip",
+      "genre": "달달물 · 뽕빨 · 남친 · 현대물",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "구자헌-432967ea",
+          "name": "구자헌",
+          "role": "달달물 · 뽕빨",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180328900d9206786b03b.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "알고 보니 남친이 내가 하는 성인방송의 큰손이었다.",
+          "traits": [
+            "장르: 달달물, 뽕빨, 남친, 현대물"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e180328900d9206786b03b",
+          "platforms": [
+            "bloom",
+            "WHIF"
+          ],
+          "links": [
+            "https://bloom-ai.me/content/8389891d-13bf-423f-8dc4-e6de47351ed7",
+            "https://www.whif.io/characters/78eabd5c-84fe-4fbb-a3e3-07b745f44f8d"
+          ]
+        },
+        {
+          "id": "권태겸-432967ea",
+          "name": "권태겸",
+          "role": "달달물 · 뽕빨",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180fa8f48ddae293bcea0.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "나를 사랑하지만 나에겐 서지 않는 남친이 결국 딜X 수집을 시작했다.",
+          "traits": [
+            "장르: 달달물, 뽕빨, 남친, 현대물"
+          ],
+          "url": "https://app.notion.com/p/X-432967ea44e180fa8f48ddae293bcea0",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/33cf96d0-23bc-432d-a153-310a2aa0bb1d"
+          ]
+        },
+        {
+          "id": "반시원-432967ea",
+          "name": "반시원",
+          "role": "달달물 · 뽕빨",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180e0a6bef0d429e67517.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "**토이 파는 남친이 자꾸 신제품 테스트를 하자고 한다?!",
+          "traits": [
+            "장르: 달달물, 뽕빨, 남친, BDSM, 현대물"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e180e0a6bef0d429e67517",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/bf3852f2-f86b-49b7-b6e1-199decff1f23"
+          ]
+        },
+        {
+          "id": "설범우-432967ea",
+          "name": "설범우",
+          "role": "달달물 · 뽕빨",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e1802894f1c61e75df9282.jpg",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "성인 웹툰 작가 남자친구가 자꾸 내 몸을 참고 자료로 쓴다.",
+          "traits": [
+            "장르: 달달물, 뽕빨, 남친, 현대물"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e1802894f1c61e75df9282",
+          "platforms": [
+            "WHIF",
+            "Tingle"
+          ],
+          "links": [
+            "https://www.whif.io/characters/71a89a7a-6c90-4ff9-8237-f1ad31cdacec",
+            "https://tingle.chat/chat/characters/61477"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "잔화비도",
+      "title": "잔화비도",
+      "genre": "시대물 · 재회 · 혐관",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "하세가와-에이지-432967ea",
+          "name": "하세가와 에이지",
+          "role": "시대물 · 재회",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180ebb5cbf6f21ab0e1a7.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "나를 대신해 더러운 일을 도맡던 대역이 야쿠자 보스가 되었다.",
+          "traits": [
+            "장르: 시대물, 재회, 혐관"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e180ebb5cbf6f21ab0e1a7",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/abc2189d-27b5-40b0-a943-e8f41bcdd4ee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "다이노-행성",
+      "title": "다이노 행성",
+      "genre": "판타지 · 수인 · 인외",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "시로코-432967ea",
+          "name": "시로코",
+          "role": "판타지 · 수인",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e18099bd21e28aeeb355b9.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "오메, 벌써 내 알을 품은 것마냥 배가 요로코롬 부풀어부렀네.",
+          "traits": [
+            "장르: 판타지, 수인, 인외"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e18099bd21e28aeeb355b9",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/0aee9361-0629-46b5-93e1-04bcf73a9e9e"
+          ]
+        },
+        {
+          "id": "에단-432967ea",
+          "name": "에단",
+          "role": "판타지 · 수인",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e1802a86c2c880542e08d4.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "우리 종족 수컷으로서 어쩔 수 없는 의무 같은 거란 말야... 번식기라 억지로 몸만 섞어준 것뿐이야…",
+          "traits": [
+            "장르: 판타지, 수인, 인외"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e1802a86c2c880542e08d4",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/3e1f17c8-3e3d-4c71-9572-293359789e27"
+          ]
+        },
+        {
+          "id": "카이론-432967ea",
+          "name": "카이론",
+          "role": "판타지 · 수인",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e18032b980facf9b1aec6d.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "숨 넣어달라고 예쁘게 입 벌려보세요. 어서.",
+          "traits": [
+            "장르: 판타지, 수인, 인외"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e18032b980facf9b1aec6d",
+          "platforms": [
+            "WHIF",
+            "Tingle"
+          ],
+          "links": [
+            "https://tingle.chat/chat/characters/51047",
+            "https://www.whif.io/characters/efaa6b56-2745-45ff-a053-d2b4089d0500"
+          ]
+        },
+        {
+          "id": "카이칸-432967ea",
+          "name": "카이칸",
+          "role": "판타지 · 수인",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180d68b86fd2ee115bbe0.jpg",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "티라노사우루스 수인의 다리를 암벽으로 착각했다?!",
+          "traits": [
+            "장르: 판타지, 수인, 인외"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e180d68b86fd2ee115bbe0",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/49801bc8-77bc-486f-b279-920f81fa36ae"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dolls-oberon",
+      "title": "Dolls Oberon",
+      "genre": "판타지 · 미스테리 · 타이쿤 · 다인물 · 수인 · 인외 · 아저씨 · 뽕빨",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "수상한-인형-공방-432967ea",
+          "name": "수상한 인형 공방",
+          "role": "판타지 · 미스테리",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e1807590c2e9340d8b39c6.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "할아버지가 남긴 인형 공방이 빚 때문에 통째로 압류당할 위기에 놓였다..!",
+          "traits": [
+            "장르: 판타지, 미스테리, 타이쿤, 다인물, 수인, 인외, 아저씨, 뽕빨"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e1807590c2e9340d8b39c6",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/36dc70bf-b8a4-4494-89f2-2dc30345f222"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "인디언과-함께-춤을",
+      "title": "인디언과 함께 춤을",
+      "genre": "판타지 · 문란",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "세이-432967ea",
+          "name": "세이",
+          "role": "판타지 · 문란",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180678687cdc0b167a2e6.jpg",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "이건 신성한 행위입니다. 얼른 더 조여보세요.",
+          "traits": [
+            "장르: 판타지, 문란"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e180678687cdc0b167a2e6",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/93bd6984-cea0-47d5-afe8-2d68b7ee3ff1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "그-남자들의-아랫도리-사정",
+      "title": "그 남자들의 아랫도리 사정",
+      "genre": "캠퍼스물 · 소꿉친구 · 페티쉬 · 까칠 · 현대물",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "오유화-432967ea",
+          "name": "오유화",
+          "role": "캠퍼스물 · 소꿉친구",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180ea8555eb5943b8c690.jpg",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "나랑 닿기만 해도💦!? 기저귀 챙겨다니는 소꿉친구",
+          "traits": [
+            "장르: 캠퍼스물, 소꿉친구, 페티쉬, 까칠, 현대물"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e180ea8555eb5943b8c690",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/3fef8e45-33b0-4a0f-a9c0-ac3c4b26009f"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "스트랩",
+      "title": "스트랩",
+      "genre": "페티쉬 · 현대물",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "도우혁-432967ea",
+          "name": "도우혁",
+          "role": "페티쉬 · 현대물",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e1809f9693cf1549c9d6d4.jpg",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "완벽주의 수제화 장인의 모델 알바가 되었다.",
+          "traits": [
+            "장르: 페티쉬, 현대물"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e1809f9693cf1549c9d6d4",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/1fc49cab-5b90-4bb2-8dac-b4ae6728e117"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "루마-쿠닝",
+      "title": "루마 쿠닝",
+      "genre": "청춘물 · 재회",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "권현서-432967ea",
+          "name": "권현서",
+          "role": "청춘물 · 재회",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e18037bb58da8621cc4432.jpg",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "발리 게스트 하우스에서 다시 만난 전남친",
+          "traits": [
+            "장르: 청춘물, 재회"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e18037bb58da8621cc4432",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/4065e0e3-24ec-4d63-badb-5ce49c5c8a9a"
+          ]
+        },
+        {
+          "id": "정려운-432967ea",
+          "name": "정려운",
+          "role": "청춘물",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e18053a433f3d3d5b96989.jpg",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "무작정 떠난 발리에서 만난 그 애.",
+          "traits": [
+            "장르: 청춘물"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e18053a433f3d3d5b96989",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/f867e35c-a815-4b3c-a291-4a3374c42175"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "핑크빛-대재앙",
+      "title": "핑크빛 대재앙",
+      "genre": "뽕빨 · 판타지 · 다인물 · 인외",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "러브-포션-no-9-432967ea",
+          "name": "러브 포션 No.9",
+          "role": "뽕빨 · 판타지",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e1809bb689e4136a4ff8f9.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "우당탕탕 던전 로맨스물! 러브 포션으로 인해 사람을 넘어 석상도 당신에게 빠져버렸습니다⁉️",
+          "traits": [
+            "장르: 뽕빨, 판타지, 다인물, 인외"
+          ],
+          "url": "https://app.notion.com/p/No-9-432967ea44e1809bb689e4136a4ff8f9",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/f31eb31b-3045-4dc5-8b0d-5f7314121672"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "욕망의-대형-항아리",
+      "title": "욕망의 대형 항아리",
+      "genre": "캠퍼스물 · 소꿉친구 · 혐관 · 현대물",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "권-432967ea",
+          "name": "권",
+          "role": "아저씨 · 느와르",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e1804fa4e0d08b967aabd4.jpg",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "\"이리 온.\" 15년 전부터 나를 키운 아저씨.",
+          "traits": [
+            "장르: 아저씨, 느와르, 문란"
+          ],
+          "url": "https://app.notion.com/p/15-432967ea44e1804fa4e0d08b967aabd4",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/56237424-5184-4eb4-b042-d9f4d1b65904"
+          ]
+        },
+        {
+          "id": "서초롱-432967ea",
+          "name": "서초롱",
+          "role": "뽕빨 · 수인",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180a0931bf6f99cbde6f4.jpg",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "젖소가 멸종해 우유가 귀해진 세상! 그 빈자리는 젖소 수인이 채우게 되었습니다.",
+          "traits": [
+            "장르: 뽕빨, 수인"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e180a0931bf6f99cbde6f4",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/a92e1401-a36d-4a36-862c-e6090fe139a2"
+          ]
+        },
+        {
+          "id": "장현우-432967ea",
+          "name": "장현우",
+          "role": "캠퍼스물 · 소꿉친구",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180e0b301fc46c42a7ac8.png",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "\"씨발 뭘 봐.\" 작은 그곳에 콤플렉스가 있는 소꿉친구",
+          "traits": [
+            "장르: 캠퍼스물, 소꿉친구, 혐관, 현대물"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e180e0b301fc46c42a7ac8",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/62ebe535-a4a3-4fb9-ac33-a7901d543942"
+          ]
+        },
+        {
+          "id": "최준영-432967ea",
+          "name": "최준영",
+          "role": "뽕빨 · 까칠",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180d7994bd0c3c1f15eb6.jpg",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "성인용품 테스트 알바하러 갔더니, 파트너가 PT쌤?!",
+          "traits": [
+            "장르: 뽕빨, 까칠, 현대물"
+          ],
+          "url": "https://app.notion.com/p/PT-432967ea44e180d7994bd0c3c1f15eb6",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/ac0e6a33-1c93-49d8-95f1-009ff04cb6e2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "화양연화",
+      "title": "화양연화",
+      "genre": "노란장판 · 재회 · 청춘물",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "전태유-432967ea",
+          "name": "전태유",
+          "role": "노란장판 · 재회",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e180d2bbf7e38146622217.jpg",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "내가 쫓아다녔던 복싱 유망주가 잠적했다.",
+          "traits": [
+            "장르: 노란장판, 재회, 청춘물"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e180d2bbf7e38146622217",
+          "platforms": [
+            "WHIF",
+            "Tingle",
+            "Zello"
+          ],
+          "links": [
+            "https://www.whif.io/characters/f031b587-b7b4-4f24-a5fa-7dfb9787311a",
+            "https://tingle.chat/chat/characters/52611",
+            "https://zellochat.kr/c/c-acf4b385-e8b3-4dd5-a168-ab5bf20c6d3e?s=N4PZ5K"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "뒷골목",
+      "title": "뒷골목",
+      "genre": "느와르 · 노란장판 · 피폐 · 문란",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "원태경-432967ea",
+          "name": "원태경",
+          "role": "느와르 · 노란장판",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e1801abf6fe809ec67ccbd.jpg",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "오늘 좀 세게하시네. 기분 안 좋으세요?",
+          "traits": [
+            "장르: 느와르, 노란장판, 피폐, 문란"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e1801abf6fe809ec67ccbd",
+          "platforms": [
+            "WHIF",
+            "Tingle"
+          ],
+          "links": [
+            "https://www.whif.io/characters/fbf71df4-ac5c-482b-9ece-097bf9bbf061",
+            "https://tingle.chat/chat/characters/59850"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "해성고",
+      "title": "해성고",
+      "genre": "학원물 · 재회 · 짝사랑 · 청춘물",
+      "emoji": "📁",
+      "image": "",
+      "color": "linear-gradient(135deg,#38465c,#151923)",
+      "characters": [
+        {
+          "id": "도윤재-432967ea",
+          "name": "도윤재",
+          "role": "학원물 · 재회",
+          "emoji": "✦",
+          "image": "images/notion/432967ea44e18037a072cf1da447e3fa.jpg",
+          "color": "linear-gradient(135deg,#38465c,#151923)",
+          "bio": "자면서까지 사람 신경 쓰이게 하고.",
+          "traits": [
+            "장르: 학원물, 재회, 짝사랑, 청춘물"
+          ],
+          "url": "https://app.notion.com/p/432967ea44e18037a072cf1da447e3fa",
+          "platforms": [
+            "WHIF"
+          ],
+          "links": [
+            "https://www.whif.io/characters/0b5087e5-6ad3-4d61-b8ea-375697e9d0d3"
+          ]
+        }
+      ]
+    }
+  ]
+}
