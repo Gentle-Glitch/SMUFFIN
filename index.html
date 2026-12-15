@@ -312,108 +312,96 @@ function updateTaskbar() {
   });
 }
 
-/* ================= Projects data =================
-   works와 characters 각각에 image 속성을 추가해서 사진을 넣을 수 있어요.
-   - image: "images/파일명.jpg" 처럼 리포지토리 안의 상대 경로를 쓰거나
-   - image: "https://..." 처럼 외부 이미지 주소(imgur 등)를 그대로 써도 됩니다.
-   - image를 비워두거나("") 아예 안 쓰면 원래처럼 이모지+그라디언트로 표시돼요.
-*/
-const worksData = [
-  {
-    id: 'neon-drift', title: '뒷골목', genre: '느와르 · 범죄', emoji: '🚨', image: '',
-    color: 'linear-gradient(135deg, #18e901, #0f0f0f)',
-    characters: [
-      { id: 'Taegyeong', name: '원태경', role: '노란장판st', emoji: '🕶️', image: '원태경.jpg', color: 'linear-gradient(135deg,#ff6ec7,#6a00ff)',
-        bio: '맞으면서도 실실 쪼개는 미X놈',
-        traits: ['95K 감사합니다!', '배경을 상당히 상세하게 했던 친구라 다른 캐릭터도 추가해 볼 생각입니다.', '제가 범죄, 블랙코미디가 먹고 싶어서 만든 친구라 조금 가벼운 성격으로 제작되었습니다.'] },
-    ]
-  },
-  {
-    id: 'moonlight-books', title: '화양연화', genre: '드라마 · 노란장판', emoji: '🍊', image: '',
-    color: 'linear-gradient(135deg, #f7a430, #24b7df)',
-    characters: [
-      { id: 'TAEYU', name: '전태유', role: '불법 파이터', emoji: '🌙', image: 'TaeU.jpg', color: 'linear-gradient(135deg,#7c2b86,#ffb3de)',
-        bio: '내가 쫓아다녔던 복싱 유망주가 잠적했다.',
-        traits: ['꿈을 꾸는 청춘', '하숙집 라이프', '제 애착 캐릭터입니다.'] },
-    ]
-  },
-  {
-    id: 'Dino Planet', title: '다이노 행성', genre: '판타지 · 고수위 · 수인(?)물', emoji: '🦖', image: '',
-    color: 'linear-gradient(#694325)',
-    characters: [
-      { id: 'Kaikan', name: '카이칸', role: '티라노 수인', emoji: '', image: '최고.png', color: 'linear-gradient(135deg,#00e5ff,#7c2b86)',
-        bio: '티라노사우루스 수인의 다리를 암벽으로 착각했다?!',
-        traits: ['낮고 기괴한 진동음', '야생 육식...? 다이노 행성 수인(?)들 중 가장 파충류스러워요!', '최상위 포식자의 여유롭지만 위험한 분위기'] },
-      { id: 'Kairon', name: '카이론', role: '모사사우루스 수인', emoji: '', image: '프로필.png', color: 'linear-gradient(135deg,#ffb347,#00e5ff)',
-        bio: '"숨 넣어달라고 예쁘게 입 벌려보세요. 어서."',
-        traits: ['오만하고 여유로운 태도', '지능적 통제', '일부러 깊은 물속으로 끌고 들어가 숨을 나누어 줍니다.'] },
-      { id: 'Ciroko', name: '시로코', role: '거대 익룡 수인', emoji: '🔬', image: 'Ciroko.jpg', color: 'linear-gradient(135deg,#ff6ec7,#00e5ff)',
-        bio: '"오메, 벌써 내 알을 품은 것마냥 배가 요로코롬 부풀어부렀네."',
-        traits: ['호흡 통제', '전라도 사투리 특유의 나른하고 다정한 어조', ' 능구렁이, 여유만만, 독점욕, 사육, 과보호'] }
-    ]
-  }
-];
+/* ================= Projects data (synced from Notion) ================= */
+let worksData = [];
 
-// 이미지가 있으면 <img>를, 없으면 이모지를 반환. 이미지 로드 실패 시 자동으로 이모지로 대체됨.
-function coverMedia(item) {
-  if (item.image) {
-    return `<img src="${item.image}" alt="${item.name || item.title}" onerror="this.replaceWith(document.createTextNode('${item.emoji}'))">`;
+function escapeHTML(value) {
+  return String(value ?? '').replace(/[&<>"']/g, ch => ({
+    '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
+  }[ch]));
+}
+function escapeAttr(value) { return escapeHTML(value); }
+
+async function loadArchive() {
+  try {
+    const response = await fetch('./data/archive.json', { cache: 'no-store' });
+    if (!response.ok) throw new Error('archive.json load failed: ' + response.status);
+    const archive = await response.json();
+    worksData = Array.isArray(archive.works) ? archive.works : [];
+    renderGallery();
+  } catch (error) {
+    console.error('Projects 데이터 로드 실패:', error);
+    document.getElementById('projectsContent').innerHTML =
+      '<p style="padding:20px;">Projects 데이터를 불러오지 못했어요. 잠시 후 다시 시도해 주세요.</p>';
   }
-  return item.emoji;
+}
+
+// 이미지가 있으면 사진을, 없으면 기본 이모지를 표시합니다.
+function coverMedia(item) {
+  const fallback = escapeHTML(item.emoji || '✦');
+  if (item.image) {
+    return `<img src="${escapeAttr(item.image)}" alt="${escapeAttr(item.name || item.title)}" onerror="this.replaceWith(document.createTextNode('${fallback}'))">`;
+  }
+  return fallback;
 }
 
 function renderCrumb(parts) {
   const el = document.getElementById('projectsCrumb');
   el.innerHTML = parts.map((p, i) => {
-    if (i === parts.length - 1) return `<span class="current">${p.label}</span>`;
-    return `<span onclick="${p.action}">${p.label}</span><span class="sep">›</span>`;
+    if (i === parts.length - 1) return `<span class="current">${escapeHTML(p.label)}</span>`;
+    return `<span onclick="${escapeAttr(p.action)}">${escapeHTML(p.label)}</span><span class="sep">›</span>`;
   }).join('');
 }
 
 function renderGallery() {
   renderCrumb([{ label: 'Projects' }]);
   const html = `<div class="work-grid">${worksData.map(w => `
-    <div class="work-card" onclick="showWork('${w.id}')">
-      <div class="work-cover" style="background:${w.color}">${coverMedia(w)}</div>
-      <div class="work-title">${w.title}</div>
-      <div class="work-tag">${w.genre}</div>
+    <div class="work-card" onclick="showWork('${escapeAttr(w.id)}')">
+      <div class="work-cover" style="background:${w.color || 'linear-gradient(135deg,#38465c,#151923)'}">${coverMedia(w)}</div>
+      <div class="work-title">${escapeHTML(w.title)}</div>
+      <div class="work-tag">${escapeHTML(w.genre || '')}</div>
     </div>`).join('')}</div>`;
   document.getElementById('projectsContent').innerHTML = html;
 }
 
 function showWork(workId) {
   const w = worksData.find(x => x.id === workId);
+  if (!w) return renderGallery();
   renderCrumb([{ label: 'Projects', action: 'renderGallery()' }, { label: w.title }]);
-  const html = `<div class="char-grid">${w.characters.map(c => `
-    <div class="char-card" onclick="showCharacter('${w.id}','${c.id}')">
-      <div class="char-avatar" style="background:${c.color}">${coverMedia(c)}</div>
-      <div class="char-name">${c.name}</div>
-      <div class="char-role">${c.role}</div>
+  const html = `<div class="char-grid">${(w.characters || []).map(c => `
+    <div class="char-card" onclick="showCharacter('${escapeAttr(w.id)}','${escapeAttr(c.id)}')">
+      <div class="char-avatar" style="background:${c.color || 'linear-gradient(135deg,#38465c,#151923)'}">${coverMedia(c)}</div>
+      <div class="char-name">${escapeHTML(c.name)}</div>
+      <div class="char-role">${escapeHTML(c.role || '')}</div>
     </div>`).join('')}</div>`;
   document.getElementById('projectsContent').innerHTML = html;
 }
 
 function showCharacter(workId, charId) {
   const w = worksData.find(x => x.id === workId);
-  const c = w.characters.find(x => x.id === charId);
+  const c = w && (w.characters || []).find(x => x.id === charId);
+  if (!w || !c) return renderGallery();
   renderCrumb([
     { label: 'Projects', action: 'renderGallery()' },
     { label: w.title, action: `showWork('${w.id}')` },
     { label: c.name }
   ]);
+  const traits = [...(c.traits || []), ...(c.platforms || []).map(p => '플랫폼: ' + p)];
+  const link = c.url ? `<p><a href="${escapeAttr(c.url)}" target="_blank" rel="noopener noreferrer">Notion에서 자세히 보기 ↗</a></p>` : '';
   const html = `<div class="char-profile">
-    <div class="char-avatar" style="background:${c.color}">${coverMedia(c)}</div>
+    <div class="char-avatar" style="background:${c.color || 'linear-gradient(135deg,#38465c,#151923)'}">${coverMedia(c)}</div>
     <div class="char-profile-body">
-      <h3>${c.name}</h3>
-      <span class="role-tag">${c.role} · ${w.title}</span>
-      <p>${c.bio}</p>
-      <b style="font-size:11px;">특징</b>
-      <ul class="traits-list">${c.traits.map(t => `<li>${t}</li>`).join('')}</ul>
+      <h3>${escapeHTML(c.name)}</h3>
+      <span class="role-tag">${escapeHTML(c.role || '')} · ${escapeHTML(w.title)}</span>
+      <p>${escapeHTML(c.bio || '')}</p>
+      ${traits.length ? '<b style="font-size:11px;">태그 및 플랫폼</b><ul class="traits-list">' + traits.map(t => '<li>' + escapeHTML(t) + '</li>').join('') + '</ul>' : ''}
+      ${link}
     </div>
   </div>`;
   document.getElementById('projectsContent').innerHTML = html;
 }
-renderGallery();
+
+loadArchive();
 
 /* ================= Firebase ================= */
 const firebaseConfig = {
