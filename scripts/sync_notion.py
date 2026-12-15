@@ -84,7 +84,7 @@ def download_image(url, page_id):
             os.makedirs("images/notion",exist_ok=True)
             path=f"images/notion/{page_id.replace('-','')}{ext}"
             with open(path,"wb") as out: out.write(response.read())
-            return "../images/notion/"+os.path.basename(path)
+            return "images/notion/"+os.path.basename(path)
     except Exception as exc:
         print(f"Image skipped for {page_id}: {exc}")
         return ""
