@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:14:23Z",
+  "generated_at": "2026-12-16T10:51:23Z",
   "source": "Notion ARCHIVE",
   "works": [
     {
@@ -268,35 +268,6 @@
           ],
           "links": [
             "https://www.whif.io/characters/8d359fb3-c82c-4433-b9a8-8c6a6916f1ff"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "꾸짖을-갈",
-      "title": "꾸짖을 갈!",
-      "genre": "느와르 · 재회",
-      "emoji": "📁",
-      "image": "",
-      "color": "linear-gradient(135deg,#38465c,#151923)",
-      "characters": [
-        {
-          "id": "갈무은-432967ea",
-          "name": "갈무은",
-          "role": "느와르 · 재회",
-          "emoji": "✦",
-          "image": "images/notion/432967ea44e180cfb157d9b21063b9bb.png",
-          "color": "linear-gradient(135deg,#38465c,#151923)",
-          "bio": "워, 눈깔 그렇게 뜨지 마. 무서워서 살겠나.",
-          "traits": [
-            "장르: 느와르, 재회"
-          ],
-          "url": "https://app.notion.com/p/432967ea44e180cfb157d9b21063b9bb",
-          "platforms": [
-            "WHIF"
-          ],
-          "links": [
-            "https://www.whif.io/characters/1ef2a12c-cdd4-40f5-8619-5551fcb1ebe2"
           ]
         }
       ]
